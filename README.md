@@ -22,6 +22,10 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 2235 | Add Two Integers | Easy | [Java](JAVA/2235-Add-Two-Integers.java) | [Python](Python/2235-Add-two-integers.py) |
 | 2413 | Smallest Even Multiple | Easy | [Java](JAVA/2413-Smallest-Even-Multiple.java) | [Python](Python/2413-Smallest-Even-Multiples.py) |
 | 2652 | Sum Multiples | Easy | [Java](JAVA/2652-Sum-Multiples.java) | [Python](Python/2652-Sum-Multiples.py) |
+| 0001 | Two Sum | Easy | [Java](JAVA/0001-Two-Sum.java) | [Python](Python/0001-Two-Sum.py) |
+
+
+
 
 ## About me
 Lucky Tiwari, B.Tech 1st year student, learning DSA and building projects.
