@@ -23,7 +23,7 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 2413 | Smallest Even Multiple | Easy | [Java](JAVA/2413-Smallest-Even-Multiple.java) | [Python](Python/2413-Smallest-Even-Multiples.py) |
 | 2652 | Sum Multiples | Easy | [Java](JAVA/2652-Sum-Multiples.java) | [Python](Python/2652-Sum-Multiples.py) |
 | 0001 | Two Sum | Easy | [Java](JAVA/0001-Two-Sum.java) | [Python](Python/0001-Two-Sum.py) |
-| 0167 | Two Sum II - Input Array Is Sorted | []| [Python](python/0167-Two-Sum-II-Input-Array-Is-Sorted.py) |
+| 0167 | Two Sum II - Input Array Is Sorted | Easy| | [Python](python/0167-Two-Sum-II-Input-Array-Is-Sorted.py) |
 
 
 
