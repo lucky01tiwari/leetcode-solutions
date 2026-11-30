@@ -24,7 +24,7 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 2652 | Sum Multiples | Easy | [Java](JAVA/2652-Sum-Multiples.java) | [Python](Python/2652-Sum-Multiples.py) |
 | 0001 | Two Sum | Easy | [Java](JAVA/0001-Two-Sum.java) | [Python](Python/0001-Two-Sum.py) |
 | 0167 | Two Sum II - Input Array Is Sorted | Easy| | [Python](python/0167-Two-Sum-II-Input-Array-Is-Sorted.py) |
-| 0009 | Palindrome Number | Easy | [JAVA] (JAVA/0009-Palindrome-Number.java) |[Python] (python/0009-Palindrome-Number.py) |
+| 0009 | Palindrome Number | Easy | [JAVA](JAVA/0009-Palindrome-Number.java) | [Python](Python/0009-Palindrome-Number.py) |
 
 
 ## About me
