@@ -26,6 +26,7 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 0167 | Two Sum II - Input Array Is Sorted | Easy| | [Python](python/0167-Two-Sum-II-Input-Array-Is-Sorted.py) |
 | 0009 | Palindrome Number | Easy | [JAVA](JAVA/0009-Palindrome-Number.java) | [Python](Python/0009-Palindrome-Number.py) |
 | 0172 | Factorial Trailing Zeroes | Medium | - | [Python](Python/0172-Factorial-Trailing-Zeroes.py) |
+| 0263 | Ugly Number | Easy | - | [Python](Python/0263-Ugly-Number.py) |
 
 ## About me
 Lucky Tiwari, B.Tech 1st year student, learning DSA and building projects.
