@@ -3,7 +3,7 @@
 My solutions to LeetCode problems, written in both **Java** and **Python**.
 
 **Goal:** 120+ problems solved by the end of Sem 1.
-**Progress:** 8 / 120
+**Progress:** 18 / 120
 
 ## Structure
 - `JAVA/` : Java solutions
