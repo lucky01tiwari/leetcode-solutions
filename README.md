@@ -31,5 +31,6 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 0292 | Nim Gmae |Easy | [Java](JAVA/0292-Nim-Game.java)| [Python](Python/0292-Nim-Game.py)|
 | 0326 | Power of Three | Easy | [Java](JAVA/0326-Power-of-Three.java) | [Python](Python/0326-Power-of-Three.py)|
 | 0189 | Rotate Array | Medium | [Java](JAVA/0189-Rotate-Array.java) | - |
+| 1480 | Running-Sum-of-1d-Array | [Java](JAVA/1480-Running-Sum-of-1d-Array.java) | [Python](Python/1480-Running-Sum-of-1d-Array.py) |
 ## About me
 Lucky Tiwari, B.Tech 1st year student, learning DSA and building projects.
