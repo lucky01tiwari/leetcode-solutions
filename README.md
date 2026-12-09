@@ -32,6 +32,6 @@ File naming: `<problem-number>-<problem-name>` (e.g. `0412-Fizz-buzz.py`)
 | 0326 | Power of Three | Easy | [Java](JAVA/0326-Power-of-Three.java) | [Python](Python/0326-Power-of-Three.py)|
 | 0189 | Rotate Array | Medium | [Java](JAVA/0189-Rotate-Array.java) | - |
 | 1480 | Running-Sum-of-1d-Array | Easy |[Java](JAVA/1480-Running-Sum-of-1d-Array.java) | [Python](Python/1480-Running-Sum-of-1d-Array.py) |
-| 0507 | Perfact Number | Easy | [Java] (JAVA/0507-Perfact-Number.Java) | [Python](Python/0507-Perfact-Number.py)|
+| 0507 | Perfact Number | Easy | [JAVA](JAVA/0507-Perfact-Number.java) | [Python](Python/0507-Perfact-Number.py)|
 ## About me
 Lucky Tiwari, B.Tech 1st year student, learning DSA and building projects.
